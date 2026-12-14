@@ -25,4 +25,4 @@ Mục tiêu: thực hành CSS và áp dụng vào giao diện TMĐT.
 
 ## Truy cập
 Mở index.html hoặc truy cập GitHub Pages sau khi triển khai: https://mintnguyen1799-cell.github.io/ecommerce-ui-improvement./CSS-CoBan/
-](https://mintnguyen1799.github.io/PTUDTMDT/
+Github https://mintnguyen1799.github.io/PTUDTMDT/
