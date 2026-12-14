@@ -11,28 +11,29 @@ Lab 04 giúp em thực hành các kiến thức CSS cơ bản như cách khai b�
 
 ## Truy cập bài thực hành
 
-- **[Xem website GitHub Pages](https://mintnguyen1799.github.io/PTUDTMDT/)**
+- **[Xem website GitHub Pages](https://mintnguyen1799.github.io/PTUDTMDT/CSS-CoBan/)**
 - **[Xem mã nguồn trên GitHub](https://github.com/mintnguyen1799/PTUDTMDT)**
 - **[Mở trang danh sách 13 bài](index.html)**
 
 ## Cấu trúc hiện tại
 
-Các file Lab 04 hiện được đặt trực tiếp ở thư mục gốc của repository:
+Các file Lab 04 được đặt chung trong thư mục `CSS-CoBan/` của repository:
 
 ```text
 PTUDTMDT/
-├── index.html                  # Trang giới thiệu và danh sách 13 bài
-├── style.css                   # CSS cho trang giới thiệu
-├── lab04-view.html             # Giao diện chung để xem 13 bài
-├── lab04-view.css              # Kiểu dáng giao diện chung
-├── lab04-exercise01.html
-├── lab04-exercise02.html
-├── ...
-├── lab04-exercise13.html
-├── lab04-exercise03.css        # Các file CSS riêng của bài tập
-├── ...
-├── README.md
-└── (các file ảnh và tài nguyên)
+    └── CSS-CoBan/
+    ├── index.html                  # Trang giới thiệu và danh sách 13 bài
+    ├── style.css                   # CSS cho trang giới thiệu
+    ├── lab04-view.html             # Giao diện chung để xem 13 bài
+    ├── lab04-view.css              # Kiểu dáng giao diện chung
+    ├── lab04-exercise01.html
+    ├── lab04-exercise02.html
+    ├── ...
+    ├── lab04-exercise13.html
+    ├── lab04-exercise03.css        # Các file CSS riêng của bài tập
+    ├── ...
+    ├── README.md
+    └── (các file ảnh và tài nguyên)
 ```
 
 ## Nội dung Lab 04
@@ -55,7 +56,7 @@ PTUDTMDT/
 
 ## Hướng dẫn kiểm tra
 
-Truy cập [GitHub Pages](https://mintnguyen1799.github.io/PTUDTMDT/), chọn một trong 13 bài Exercise trên trang chính hoặc sử dụng các liên kết ở bảng trên. Khung xem chung có điều hướng giữa các bài và liên kết mở bài gốc; CSS của từng bài được tách riêng để giữ đúng kết quả thực hành.
+Truy cập [GitHub Pages](https://mintnguyen1799.github.io/PTUDTMDT/CSS-CoBan/), chọn một trong 13 bài Exercise trên trang chính hoặc sử dụng các liên kết ở bảng trên. Khung xem chung có điều hướng giữa các bài và liên kết mở bài gốc; CSS của từng bài được tách riêng để giữ đúng kết quả thực hành.
 
 ## Tự đánh giá
 
