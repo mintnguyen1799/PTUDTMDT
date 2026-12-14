@@ -20,19 +20,26 @@ PTUDTMDT/
 │   ├── index.html
 │   ├── Lab08/
 │   │   ├── index.html
-│   │   └── Các trang HTML, CSS, JS và hình ảnh
+│   │   ├── js/
+│   │   ├── css/
+│   │   └── các bài thực hành và ảnh
 │   ├── Lab09/
 │   │   ├── index.html
-│   │   └── Tài nguyên đã tải lên
+│   │   ├── js/
+│   │   ├── css/
+│   │   └── lab09-walkthrough01.html đến 08.html
 │   └── Lab10/
 │       ├── index.html
-│       └── Các trang HTML, JS và hình ảnh
+│       ├── js/
+│       ├── css/
+│       ├── data/
+│       └── lab10-walkthrough01.html đến 10.html
 ├── index.html
 └── README.md
 ```
 
-## Tình trạng dữ liệu
+## Tình trạng
 
-Các tệp Lab 08 và Lab 10 đã được gom theo nhóm từ những file tải lên GitHub. Lab 09 hiện có các tài nguyên đã tải lên, nhưng chưa có đầy đủ các trang `lab09-walkthrough*.html` và các tệp JavaScript tương ứng trong repository; cần bổ sung từ bản sao cũ. Một số tài nguyên bổ sung cho Lab 10 cũng chưa được tải lên.
+Các trang HTML của 8 Exercise Lab 09 và 10 Exercise Lab 10 đã có trên GitHub, cùng các đường dẫn tài nguyên nội bộ tương ứng. Các trang 9.1–9.2 được khôi phục từ cấu trúc DOM cùng bộ JavaScript của Lab 09.
 
-Trang danh mục của các Lab dùng giao diện đồng nhất với CSS Cơ Bản. Mã JavaScript của các bài tập được giữ trong tệp riêng; không áp dụng CSS trang danh mục lên nội dung bài thực hành.
+Danh mục các Lab được trình bày đồng nhất với CSS Cơ Bản. Phần minh họa trong mỗi Exercise vẫn giữ CSS và JavaScript riêng. Một số bài jQuery có thể cần kết nối dịch vụ ngoài khi chạy.
