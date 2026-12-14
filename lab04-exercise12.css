@@ -77,7 +77,7 @@ figure div {
    border: solid 1px #999999;
    border-radius: 4px;
    -webkit-border-radius: 4px;
-   background-image: url(images/gray-gradient.gif);
+   background-image: url(gray-gradient.gif);
    background-repeat: repeat-x;
 }
 
