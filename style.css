@@ -1,1 +1,31 @@
-*{box-sizing:border-box}body{margin:0;background:#f5f4fa;color:#25233c;font:16px/1.65 system-ui,sans-serif}main{max-width:1100px;margin:auto;padding:32px 22px}header{background:#292344;color:white;padding:28px;border-radius:24px;display:flex;gap:24px;align-items:center;flex-wrap:wrap}.avatar{width:90px;height:90px;border-radius:50%;background:#e6d9ff;color:#292344;display:grid;place-items:center;font-size:28px;font-weight:700}h1{font-size:clamp(26px,4vw,44px);line-height:1.2;margin:8px 0}h2{margin-top:32px}a{color:#5942a0}header a{color:#e6d9ff}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}.tile{display:block;background:white;border:1px solid #e5e0ef;border-radius:16px;padding:18px;text-decoration:none;color:inherit}.tile:hover,.tile:focus-visible{border-color:#7654c6;box-shadow:0 4px 18px #ddd5ef}.num{color:#7654c6;font-weight:bold}.tile p{font-size:14px;color:#57536a}.panel{background:white;border-radius:16px;padding:22px;margin-top:18px}footer{margin-top:30px;color:#57536a}
+/* Lab 04 - Trang danh muc CSS co ban. Khong tac dong vao cac trang exercise. */
+:root{color-scheme:light;--ink:#25233c;--muted:#635f75;--accent:#6744b5;--line:#e7e0f1;--surface:#fff}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:linear-gradient(180deg,#f6f2fe 0%,#f8f7fc 45%,#f4f3fa 100%);color:var(--ink);font:16px/1.7 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:1160px;margin:auto;padding:36px 24px 54px}
+header{position:relative;overflow:hidden;background:linear-gradient(125deg,#282042 0%,#433064 72%,#62458f 100%);color:white;padding:38px;border-radius:26px;display:flex;gap:28px;align-items:center;flex-wrap:wrap;box-shadow:0 16px 35px #34264b20}
+header::after{content:"";position:absolute;width:210px;height:210px;right:-80px;top:-95px;border:1px solid #ffffff33;border-radius:50%;pointer-events:none}
+header>div:last-child{position:relative;z-index:1}
+.avatar{flex:0 0 96px;width:96px;height:96px;border-radius:24px;background:#eee1ff;color:#33224f;display:grid;place-items:center;font-size:31px;font-weight:800;box-shadow:0 8px 24px #170e3040}
+header small{font-size:12px;font-weight:700;letter-spacing:.12em;color:#d7c6ff}
+h1{font-size:clamp(28px,4vw,44px);line-height:1.2;margin:8px 0 12px;letter-spacing:-.025em}
+h2{font-size:clamp(21px,2.5vw,27px);line-height:1.3;margin:34px 0 18px}
+a{color:var(--accent)}
+header a{color:#e9ddff;text-underline-offset:3px}
+header a:hover{color:white}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:26px 30px;margin-top:22px;box-shadow:0 5px 22px #372b5210}
+.panel h2:first-child{margin-top:0}
+.panel h2:not(:first-child){margin-top:30px}
+.panel p{margin:0 0 10px;color:#494559}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.tile{display:flex;flex-direction:column;min-height:215px;background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:22px;text-decoration:none;color:inherit;transition:transform .18s ease,border-color .18s ease,box-shadow .18s ease;box-shadow:0 2px 12px #34264b0b}
+.tile:hover,.tile:focus-visible{transform:translateY(-4px);border-color:#ac92e4;box-shadow:0 12px 26px #51407d20;outline:none}
+.num{color:var(--accent);font-weight:800;font-size:12px;letter-spacing:.075em}
+.tile h3{font-size:18px;line-height:1.4;margin:12px 0 7px}
+.tile p{font-size:14px;line-height:1.6;color:var(--muted);margin:0 0 18px}
+.tile>span:last-child{margin-top:auto;color:var(--accent);font-weight:700;font-size:14px}
+footer{margin-top:34px;padding-top:18px;border-top:1px solid var(--line);color:var(--muted);text-align:center;font-size:14px}
+@media(max-width:850px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}main{padding:24px 18px 42px}}
+@media(max-width:560px){.grid{grid-template-columns:1fr}.tile{min-height:auto}.panel{padding:22px}header{padding:26px 22px;gap:18px;border-radius:20px}.avatar{width:72px;height:72px;flex-basis:72px;border-radius:18px;font-size:24px}main{padding:16px 14px 36px}h2{margin-top:28px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.tile{transition:none}}
