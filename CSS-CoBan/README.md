@@ -21,16 +21,16 @@ Các file Lab 04 được đặt chung trong thư mục `CSS-CoBan/` của repos
 
 ```text
 PTUDTMDT/
-    └── CSS-CoBan/
-    ├── index.html                  # Trang giới thiệu và danh sách 13 bài
-    ├── style.css                   # CSS cho trang giới thiệu
-    ├── lab04-view.html             # Giao diện chung để xem 13 bài
-    ├── lab04-view.css              # Kiểu dáng giao diện chung
+└── CSS-CoBan/
+    ├── index.html              # Trang giới thiệu và danh sách 13 bài
+    ├── style.css               # CSS trang giới thiệu
+    ├── lab04-view.html         # Giao diện chung để xem 13 bài
+    ├── lab04-view.css          # CSS giao diện chung
     ├── lab04-exercise01.html
     ├── lab04-exercise02.html
     ├── ...
     ├── lab04-exercise13.html
-    ├── lab04-exercise03.css        # Các file CSS riêng của bài tập
+    ├── lab04-exercise03.css    # Các file CSS riêng
     ├── ...
     ├── README.md
     └── (các file ảnh và tài nguyên)
