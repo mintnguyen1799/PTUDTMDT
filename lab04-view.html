@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chi tiết bài thực hành | CSS Cơ Bản – Lab 04</title>
+<link rel="stylesheet" href="lab04-view.css">
+</head>
+<body>
+<div class="app">
+  <aside class="side">
+    <a class="brand" href="./"><span class="logo">XM</span><span><strong>CSS Cơ Bản</strong><small>Lab 04 · UEH</small></span></a>
+    <div class="side-label">DANH SÁCH BÀI THỰC HÀNH</div>
+    <nav id="exercise-list" aria-label="Danh sách 13 bài tập"></nav>
+    <a class="home-link" href="./">← Về trang danh sách</a>
+  </aside>
+  <main class="content">
+    <header class="top"><div><div class="eyebrow">PHÁT TRIỂN ỨNG DỤNG TMĐT · LAB 04</div><h1 id="exercise-name">Bài thực hành CSS</h1><p id="exercise-info">Quan sát trực tiếp kết quả áp dụng CSS trong từng bài tập.</p></div><span class="count" id="progress">01 / 13</span></header>
+    <section class="work">
+      <div class="work-head"><div><strong>Kết quả thực hành</strong><span>Giao diện bên dưới hiển thị nguyên bản bài tập, tách biệt CSS để giữ đúng kỹ thuật.</span></div><a id="original-link" href="lab04-exercise01.html" target="_blank" rel="noopener">Mở trang gốc ↗</a></div>
+      <div class="frame-wrap"><iframe id="exercise-frame" title="Kết quả bài thực hành" loading="eager"></iframe></div>
+    </section>
+    <nav class="bottom-nav" aria-label="Chuyển bài"><a id="prev-link" href="./">← Bài trước</a><a href="./">Tất cả 13 bài</a><a id="next-link" href="./">Bài tiếp theo →</a></nav>
+    <footer>Nguyễn Thị Xuân Mai · CSS Cơ Bản – Lab 04 · Giữ nguyên mã CSS của các bài thực hành</footer>
+  </main>
+</div>
+<script>
+(function(){
+const names=["Adding Styles","Embedded Style Sheets","External Style Sheets","Element, Class, and ID Selectors","Attribute Selectors","Pseudo Selectors and Lists","Contextual Selectors","CSS Cascade","Borders, Margins, and Padding","Background Style","CSS Font Sizes","CSS Fonts","CSS Paragraphs"];
+const desc=["Khai báo CSS trực tiếp trong thuộc tính style của HTML.","Sử dụng thẻ style để viết CSS bên trong trang HTML.","Liên kết trang HTML với tệp CSS bên ngoài.","Thực hành bộ chọn theo tên thẻ, class và id.","Sử dụng bộ chọn theo thuộc tính HTML.","Định dạng liên kết, trạng thái và danh sách điều hướng.","Sử dụng bộ chọn theo quan hệ giữa các phần tử.","Quan sát độ ưu tiên và tính kế thừa trong CSS.","Thực hành viền, lề ngoài và khoảng đệm của Box Model.","Định dạng nền và sử dụng ảnh sprite.","So sánh các đơn vị kích thước chữ.","Sử dụng các phông chữ và Google Fonts.","Căn chỉnh đoạn văn, khoảng cách dòng và hiệu ứng chữ."];
+const raw=Number(new URLSearchParams(location.search).get("bai"));const n=Number.isInteger(raw)&&raw>=1&&raw<=13?raw:1;
+const url=i=>"lab04-view.html?bai="+i;
+const original="lab04-exercise"+String(n).padStart(2,"0")+".html";
+document.title="Exercise 4."+n+" – "+names[n-1]+" | CSS Cơ Bản";
+document.getElementById("exercise-name").textContent="Exercise 4."+n+" · "+names[n-1];
+document.getElementById("exercise-info").textContent=desc[n-1];
+document.getElementById("progress").textContent=String(n).padStart(2,"0")+" / 13";
+document.getElementById("original-link").href=original;
+const frame=document.getElementById("exercise-frame");frame.src=original;frame.title="Bản gốc Exercise 4."+n+" – "+names[n-1];
+const list=document.getElementById("exercise-list");
+names.forEach((name,i)=>{const a=document.createElement("a");a.href=url(i+1);a.className="exercise-item"+(i+1===n?" current":"");if(i+1===n)a.setAttribute("aria-current","page");const number=document.createElement("span");number.className="exercise-number";number.textContent=String(i+1).padStart(2,"0");const txt=document.createElement("span");txt.className="item-name";txt.textContent=name;a.append(number,txt);list.append(a)});
+const prev=document.getElementById("prev-link"),next=document.getElementById("next-link");if(n>1)prev.href=url(n-1);else{prev.classList.add("disabled");prev.removeAttribute("href")}if(n<13)next.href=url(n+1);else{next.classList.add("disabled");next.removeAttribute("href")}
+})();
+</script>
+</body></html>
