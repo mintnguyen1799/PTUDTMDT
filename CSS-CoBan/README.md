@@ -54,9 +54,8 @@ PTUDTMDT/
 | 4.12 | CSS Fonts | [Mở bài 4.12](lab04-view.html?bai=12) |
 | 4.13 | CSS Paragraphs | [Mở bài 4.13](lab04-view.html?bai=13) |
 
-## Hướng dẫn kiểm tra
 
-Truy cập [GitHub Pages](https://mintnguyen1799.github.io/PTUDTMDT/CSS-CoBan/), chọn một trong 13 bài Exercise trên trang chính hoặc sử dụng các liên kết ở bảng trên. Khung xem chung có điều hướng giữa các bài và liên kết mở bài gốc; CSS của từng bài được tách riêng để giữ đúng kết quả thực hành.
+Truy cập Github Page: https://mintnguyen1799.github.io/PTUDTMDT/CSS-CoBan/
 
 ## Tự đánh giá
 
