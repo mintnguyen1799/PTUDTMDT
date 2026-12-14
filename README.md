@@ -23,6 +23,8 @@ Các file Lab 04 hiện được đặt trực tiếp ở thư mục gốc của
 PTUDTMDT/
 ├── index.html                  # Trang giới thiệu và danh sách 13 bài
 ├── style.css                   # CSS cho trang giới thiệu
+├── lab04-view.html             # Giao diện chung để xem 13 bài
+├── lab04-view.css              # Kiểu dáng giao diện chung
 ├── lab04-exercise01.html
 ├── lab04-exercise02.html
 ├── ...
@@ -37,23 +39,23 @@ PTUDTMDT/
 
 | Bài | Chủ đề | Xem kết quả |
 | --- | --- | --- |
-| 4.1 | Adding Styles | [Mở bài 4.1](lab04-exercise01.html) |
-| 4.2 | Embedded Style Sheets | [Mở bài 4.2](lab04-exercise02.html) |
-| 4.3 | External Style Sheets | [Mở bài 4.3](lab04-exercise03.html) |
-| 4.4 | Element, Class, and ID Selectors | [Mở bài 4.4](lab04-exercise04.html) |
-| 4.5 | Attribute Selectors | [Mở bài 4.5](lab04-exercise05.html) |
-| 4.6 | Pseudo Selectors and Lists | [Mở bài 4.6](lab04-exercise06.html) |
-| 4.7 | Contextual Selectors | [Mở bài 4.7](lab04-exercise07.html) |
-| 4.8 | CSS Cascade | [Mở bài 4.8](lab04-exercise08.html) |
-| 4.9 | Borders, Margins, and Padding | [Mở bài 4.9](lab04-exercise09.html) |
-| 4.10 | Background Style | [Mở bài 4.10](lab04-exercise10.html) |
-| 4.11 | CSS Font Sizes | [Mở bài 4.11](lab04-exercise11.html) |
-| 4.12 | CSS Fonts | [Mở bài 4.12](lab04-exercise12.html) |
-| 4.13 | CSS Paragraphs | [Mở bài 4.13](lab04-exercise13.html) |
+| 4.1 | Adding Styles | [Mở bài 4.1](lab04-view.html?bai=1) |
+| 4.2 | Embedded Style Sheets | [Mở bài 4.2](lab04-view.html?bai=2) |
+| 4.3 | External Style Sheets | [Mở bài 4.3](lab04-view.html?bai=3) |
+| 4.4 | Element, Class, and ID Selectors | [Mở bài 4.4](lab04-view.html?bai=4) |
+| 4.5 | Attribute Selectors | [Mở bài 4.5](lab04-view.html?bai=5) |
+| 4.6 | Pseudo Selectors and Lists | [Mở bài 4.6](lab04-view.html?bai=6) |
+| 4.7 | Contextual Selectors | [Mở bài 4.7](lab04-view.html?bai=7) |
+| 4.8 | CSS Cascade | [Mở bài 4.8](lab04-view.html?bai=8) |
+| 4.9 | Borders, Margins, and Padding | [Mở bài 4.9](lab04-view.html?bai=9) |
+| 4.10 | Background Style | [Mở bài 4.10](lab04-view.html?bai=10) |
+| 4.11 | CSS Font Sizes | [Mở bài 4.11](lab04-view.html?bai=11) |
+| 4.12 | CSS Fonts | [Mở bài 4.12](lab04-view.html?bai=12) |
+| 4.13 | CSS Paragraphs | [Mở bài 4.13](lab04-view.html?bai=13) |
 
 ## Hướng dẫn kiểm tra
 
-Truy cập [GitHub Pages](https://mintnguyen1799.github.io/PTUDTMDT/), chọn một trong 13 bài Exercise trên trang chính hoặc sử dụng các liên kết ở bảng trên để xem kết quả từng bài.
+Truy cập [GitHub Pages](https://mintnguyen1799.github.io/PTUDTMDT/), chọn một trong 13 bài Exercise trên trang chính hoặc sử dụng các liên kết ở bảng trên. Khung xem chung có điều hướng giữa các bài và liên kết mở bài gốc; CSS của từng bài được tách riêng để giữ đúng kết quả thực hành.
 
 ## Tự đánh giá
 
