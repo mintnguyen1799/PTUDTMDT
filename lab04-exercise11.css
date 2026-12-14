@@ -71,13 +71,13 @@ figure div {
    border: solid 1px #999999;
    border-radius: 4px;
    -webkit-border-radius: 4px;
-   background-image: url(images/gray-gradient.gif);
+   background-image: url(gray-gradient.gif);
    background-repeat: repeat-x;
 }
 
 span.share{
   display: inline-block;
-  background: url(images/glyphicons-halflings.png) no-repeat;
+  background: url(glyphicons-halflings.png) no-repeat;
   width: 14px;
   height: 14px;
   background-position: -120px -72px;  
